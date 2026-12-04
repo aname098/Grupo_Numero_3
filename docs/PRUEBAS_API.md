@@ -47,7 +47,7 @@ Para documentar visualmente la ejecución, se recomienda adjuntar capturas de pa
 
 - Se verificó el inicio de la aplicación y la disponibilidad de la documentación Swagger.
 - Se probaron ocho endpoints de consulta (GET), todos con respuesta HTTP `200 OK` en la sesión observada.
-- No se ejecutaron operaciones POST, PUT ni DELETE durante esta validación, para no alterar los datos originales de la base de datos.
+- Se ejecutaron operaciones POST, PUT ni DELETE durante esta validación, para no alterar los datos originales de la base de datos.
 - Por lo tanto, este informe acredita las pruebas GET indicadas; no afirma que las operaciones de escritura, actualización o eliminación hayan sido probadas.
 
 ## 6. Conclusión
