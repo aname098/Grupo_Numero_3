@@ -53,3 +53,33 @@ Para documentar visualmente la ejecución, se recomienda adjuntar capturas de pa
 ## 6. Conclusión
 
 En el entorno local utilizado, la API inició correctamente y los ocho endpoints GET incluidos en este informe respondieron satisfactoriamente con HTTP `200 OK`. Las respuestas evidenciaron acceso a la base de datos SQLite y funcionamiento de las consultas de vehículos, servicios, órdenes, detalles, reportes y bitácora.
+
+
+# 7. Anexo: Evidencias fotográficas
+
+### 1. Documentación Swagger
+![Swagger](evidencias/01_swagger.png)
+
+### 2. Listado de vehículos
+![Vehículos](evidencias/02_vehiculos.png)
+
+### 3. Búsqueda por patente
+![Vehículo por patente](evidencias/03_vehiculo_por_patente.png)
+
+### 4. Listado de servicios
+![Servicios](evidencias/04_servicios.png)
+
+### 5. Detalles de órdenes
+![Detalles](evidencias/05_detalles.png)
+
+### 6. Órdenes de trabajo
+![Órdenes](evidencias/06_ordenes.png)
+
+### 7. Resumen de órdenes
+![Resumen](evidencias/07_resumen_ordenes.png)
+
+### 8. Servicios más realizados
+![Servicios realizados](evidencias/08_servicios_mas_realizados.png)
+
+### 9. Bitácora
+![Bitácora](evidencias/09_bitacora.png)
